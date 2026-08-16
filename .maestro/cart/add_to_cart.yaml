@@ -1,0 +1,9 @@
+appId: org.reactjs.native.example.uniquevastra
+---
+- launchApp
+- tapOn:
+    id: "add-to-cart-btn"
+- assertVisible: "Added to Shopping Bag"
+- tapOn: "View Bag"
+- assertVisible: "Shopping Bag"
+- assertVisible: "PROCEED TO CHECKOUT"

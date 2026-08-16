@@ -1,0 +1,24 @@
+appId: org.reactjs.native.example.uniquevastra
+---
+- launchApp
+- tapOn:
+    id: "signup-nav-link"
+- assertVisible: "Create Account"
+- tapOn:
+    id: "signup-name-input"
+- inputText: "Test Customer"
+- tapOn:
+    id: "signup-email-input"
+- inputText: "maestro_test_user@uniquevastra.com"
+- tapOn:
+    id: "signup-phone-input"
+- inputText: "9876543210"
+- tapOn:
+    id: "signup-password-input"
+- inputText: "CustomerPass@123"
+- tapOn:
+    id: "signup-confirm-password-input"
+- inputText: "CustomerPass@123"
+- tapOn:
+    id: "signup-submit-btn"
+- assertVisible: "UNIQUEVASTRA"

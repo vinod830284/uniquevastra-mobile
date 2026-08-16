@@ -1,0 +1,7 @@
+appId: org.reactjs.native.example.uniquevastra
+---
+env:
+  TEST_EMAIL: customer@uniquevastra.com
+  TEST_PASSWORD: CustomerPass@123
+  TEST_NAME: UniqueVastra Tester
+  TEST_PHONE: +919876543210

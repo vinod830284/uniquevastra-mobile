@@ -1,0 +1,9 @@
+appId: org.reactjs.native.example.uniquevastra
+---
+- launchApp
+- tapOn: "Profile"
+- assertVisible: "MY SHOPPING ACCOUNT"
+- tapOn:
+    id: "profile-logout-btn"
+- tapOn: "Logout"
+- assertVisible: "Welcome Back"

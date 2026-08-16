@@ -1,0 +1,33 @@
+appId: org.reactjs.native.example.uniquevastra
+---
+- launchApp
+- assertVisible: "Welcome Back"
+- tapOn:
+    id: "login-email-input"
+- eraseText
+- inputText: "customer@uniquevastra.com"
+- hideKeyboard
+- tapOn:
+    id: "login-password-input"
+- eraseText
+- inputText: "CustomerPass@123"
+- hideKeyboard
+- tapOn:
+    id: "login-submit-btn"
+- assertVisible: "UNIQUEVASTRA"
+- scrollUntilVisible:
+    element: "Shadow Cyberpunk Oversized Graphic Tee"
+    direction: DOWN
+- tapOn: "Shadow Cyberpunk Oversized Graphic Tee"
+- assertVisible: "TOTAL PRICE"
+- tapOn:
+    id: "add-to-cart-btn"
+- assertVisible: "Added to Shopping Bag"
+- tapOn: "View Bag"
+- assertVisible: "Shopping Bag"
+- tapOn:
+    id: "cart-checkout-btn"
+- assertVisible: "1. DELIVERY ADDRESS"
+- tapOn:
+    id: "place-order-btn"
+- assertVisible: "Order Confirmed"

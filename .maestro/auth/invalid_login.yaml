@@ -1,0 +1,16 @@
+appId: org.reactjs.native.example.uniquevastra
+---
+- launchApp
+- assertVisible: "Welcome Back"
+- tapOn:
+    id: "login-email-input"
+- eraseText
+- inputText: "invalid_user@uniquevastra.com"
+- tapOn:
+    id: "login-password-input"
+- eraseText
+- inputText: "WrongPassword999"
+- tapOn:
+    id: "login-submit-btn"
+- assertVisible: "⚠️"
+- assertVisible: "Welcome Back"
